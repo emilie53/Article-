@@ -1,4 +1,4 @@
-Analyse article
+Analyse article jusqu'à l'objet phyloseq - Emilie Jeanson
 ================
 
 CC APO MFA 2027
