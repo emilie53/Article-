@@ -1,10 +1,9 @@
 ---
-title: "Analyse article"
+title: "Analyse article - Emilie Jeanson"
 output: github_document
-auteur : Emilie JEANSON
 ---
 
-CC APO MFA 2027 
+    CC APO MFA décembre 2026
 
 Ce document traite les données de l'article d'Okamoto Y, Ichinohe N, Woo C, et al. *Contrasting gut microbiota in captive Eurasian otters (Lutra lutra) by age*. 
 Arch Microbiol. 2021;203(9):5405-5416. doi:10.1007/s00203-021-02526-w
@@ -470,3 +469,5 @@ De plus, l'exclusion de O40Y réduit le groupe 4-5 mois à 13 échantillons au l
 Enfin, les 39 échantillons proviennent de seulement 7 loutres, et tous les adultes/juvéniles ont été prélevés en été : les échantillons ne sont pas indépendants, et l'âge est confondu avec l'individu et la date de prélèvement.
 
 Suite. Il reste à rarifier à 9 700 lectures, puis à comparer les groupes d'âge (diversité alpha et bêta, composition par phylum et par famille).
+
+fin ! 
