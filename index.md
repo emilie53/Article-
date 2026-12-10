@@ -857,11 +857,10 @@ round(100 * moyennes[c("Streptococcaceae", "Peptostreptococcaceae",
 
 Famille Article (UNOISE3) DADA2
 
-Streptococcaceae 44 \| 40 \| 23 \| 0,1 \| \| 44,3 \| 43,6 \| 28 \| 0,2
-Peptostreptococcaceae 6,5 \| 13 \| 20 \| 41 \| \| 6,6 \| 11,1 \| 19,6 \|
-36,5 Enterobacteriaceae. 16 \| 0,2 \| 2 \| 0,1 \| \| 18,6 \| 0,4 \| 2,6
-\| 0,3 Clostridiaceae(\_1) 9,5 \| 35 \| 29 \| 22 \| \| 7 \| 37,2 \| 31,7
-\| 22,4
+Streptococcaceae       44 \| 40 \| 23 \| 0,1 \| \| 44,3 \| 43,6 \| 28 \| 0,2
+Peptostreptococcaceae 6,5 \| 13 \| 20 \| 41  \| \| 6,6 \| 11,1 \| 19,6\|36,5
+Enterobacteriaceae     16 \| 0,2 \| 2 \| 0,1 \| \| 18,6 \| 0,4 \| 2,6 \| 0,3
+Clostridiaceae(\_1)   9,5 \| 35 \| 29 \| 22  \| \| 7    \| 37,2\| 31,7\| 22,4
 
 ``` r
 # Valeurs de l'article (% moyen par groupe d'âge)
